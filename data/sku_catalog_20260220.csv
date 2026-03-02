@@ -1,0 +1,655 @@
+SKU_ID,Category,Volume_CBM,Weight_KG,AvgUnitsPerOrder,IsActive
+PROD-00001,Pharmacy,0.001405,0.17,0.8,True
+PROD-00002,Pharmacy,0.009478,0.2,1.3,True
+PROD-00003,Pharmacy,0.003574,0.42,2.0,True
+PROD-00004,Pharmacy,0.004637,1.24,0.9,True
+PROD-00005,Pharmacy,0.004419,0.33,1.4,True
+PROD-00006,Pharmacy,0.003661,0.13,1.4,True
+PROD-00007,Pharmacy,0.002418,0.21,0.7,True
+PROD-00008,Pharmacy,0.000959,1.35,1.4,True
+PROD-00009,Pharmacy,0.011223,0.68,0.9,True
+PROD-00010,Pharmacy,0.001751,0.22,1.3,True
+PROD-00011,Pharmacy,0.004087,1.17,0.6,True
+PROD-00012,Pharmacy,0.00713,0.39,1.1,True
+PROD-00013,Pharmacy,0.001648,0.12,1.8,True
+PROD-00014,Pharmacy,0.008154,0.47,1.2,True
+PROD-00015,Pharmacy,0.003211,0.39,1.1,True
+PROD-00016,Pharmacy,0.001027,0.18,1.1,True
+PROD-00017,Pharmacy,0.00668,0.2,1.6,True
+PROD-00018,Pharmacy,0.004572,0.19,3.6,True
+PROD-00019,Pharmacy,0.006791,0.22,0.8,True
+PROD-00020,Pharmacy,0.002921,0.21,0.5,True
+PROD-00021,Pharmacy,0.017771,1.03,1.4,True
+PROD-00022,Pharmacy,0.0028,0.4,1.2,True
+PROD-00023,Pharmacy,0.005027,0.53,0.8,True
+PROD-00024,Pharmacy,0.003571,0.6,1.1,True
+PROD-00025,Pharmacy,0.007715,1.03,0.9,True
+PROD-00026,Pharmacy,0.002161,0.33,2.5,True
+PROD-00027,Pharmacy,0.004729,0.55,0.8,True
+PROD-00028,Pharmacy,0.003639,0.35,2.0,True
+PROD-00029,Pharmacy,0.003345,0.34,1.1,True
+PROD-00030,Pharmacy,0.003831,0.28,2.2,True
+PROD-00031,Pharmacy,0.002626,1.2,1.2,True
+PROD-00032,Pharmacy,0.000933,0.2,1.2,True
+PROD-00033,Pharmacy,0.003869,0.29,1.5,True
+PROD-00034,Pharmacy,0.00412,0.5,1.6,True
+PROD-00035,Pharmacy,0.003472,0.58,0.8,True
+PROD-00036,Pharmacy,0.009584,0.3,2.3,True
+PROD-00037,Pharmacy,0.011334,0.64,1.6,True
+PROD-00038,Pharmacy,0.002012,0.44,2.0,True
+PROD-00039,Pharmacy,0.004301,0.17,1.5,True
+PROD-00040,Pharmacy,0.002572,0.17,2.6,True
+PROD-00041,Pharmacy,0.002632,0.56,0.5,True
+PROD-00042,Pharmacy,0.009729,0.43,1.3,True
+PROD-00043,Pharmacy,0.001047,0.37,0.6,True
+PROD-00044,Pharmacy,0.009501,0.67,1.8,True
+PROD-00045,Pharmacy,0.005357,0.26,2.2,True
+PROD-00046,Pharmacy,0.002646,0.81,1.4,True
+PROD-00047,Pharmacy,0.002239,0.42,1.7,True
+PROD-00048,Pharmacy,0.013217,0.45,0.9,True
+PROD-00049,Pharmacy,0.006971,0.21,3.8,True
+PROD-00050,Pharmacy,0.005007,0.24,2.0,True
+PROD-00051,Pharmacy,0.004479,0.42,0.8,True
+PROD-00052,Pharmacy,0.003705,0.38,1.3,True
+PROD-00053,Pharmacy,0.005153,0.56,0.9,True
+PROD-00054,Pharmacy,0.001617,0.6,1.8,True
+PROD-00055,Pharmacy,0.002638,0.34,0.8,True
+PROD-00056,Pharmacy,0.003688,0.83,1.3,True
+PROD-00057,Pharmacy,0.000695,0.28,4.7,True
+PROD-00058,Pharmacy,0.008131,0.24,2.3,True
+PROD-00059,Pharmacy,0.002867,0.33,1.9,True
+PROD-00060,Pharmacy,0.004562,0.49,1.5,True
+PROD-00061,Pharmacy,0.006792,1.96,1.5,True
+PROD-00062,Pharmacy,0.003188,0.32,0.7,True
+PROD-00063,Pharmacy,0.007356,0.48,1.2,True
+PROD-00064,Pharmacy,0.002756,0.16,2.5,True
+PROD-00065,Pharmacy,0.004052,0.14,1.1,True
+PROD-00066,Pharmacy,0.004727,0.16,1.9,True
+PROD-00067,Pharmacy,0.009105,0.19,1.5,True
+PROD-00068,Pharmacy,0.007681,0.93,1.2,True
+PROD-00069,Pharmacy,0.0059,0.27,1.0,True
+PROD-00070,Pharmacy,0.002057,0.41,0.6,True
+PROD-00071,Pharmacy,0.014389,0.54,1.3,True
+PROD-00072,Pharmacy,0.008162,0.25,1.3,True
+PROD-00073,Pharmacy,0.001305,0.4,2.3,True
+PROD-00074,Pharmacy,0.003016,0.45,2.2,True
+PROD-00075,Pharmacy,0.004861,0.19,1.6,True
+PROD-00076,Pharmacy,0.003415,0.24,0.8,True
+PROD-00077,Pharmacy,0.012496,0.73,1.4,True
+PROD-00078,Pharmacy,0.010541,0.48,1.3,True
+PROD-00079,Pharmacy,0.005285,0.26,1.3,True
+PROD-00080,Pharmacy,0.003034,0.19,1.7,True
+PROD-00081,Pharmacy,0.020574,0.38,1.3,True
+PROD-00082,Pharmacy,0.021924,0.54,1.6,True
+PROD-00083,Pharmacy,0.001321,0.31,0.7,True
+PROD-00084,Pharmacy,0.009186,0.11,1.2,True
+PROD-00085,Pharmacy,0.000934,0.64,1.1,True
+PROD-00086,Pharmacy,0.104564,0.31,0.9,True
+PROD-00087,Pharmacy,0.003421,0.28,1.3,True
+PROD-00088,Pharmacy,0.003995,0.19,1.6,True
+PROD-00089,Pharmacy,0.004266,0.73,0.5,True
+PROD-00090,Pharmacy,0.003551,0.58,2.3,True
+PROD-00091,Pharmacy,0.001742,0.64,1.2,True
+PROD-00092,Pharmacy,0.002719,"2,42",2.0,True
+PROD-00093,Pharmacy,0.002517,0.87,1.1,True
+PROD-00094,Pharmacy,0.010604,0.38,0.4,True
+PROD-00095,Pharmacy,0.004088,0.32,0.8,True
+PROD-00096,Pharmacy,0.000941,1.13,0.8,True
+PROD-00097,Pharmacy,0.007297,0.2,0.7,True
+PROD-00098,Pharmacy,0.003197,0.4,0.9,True
+PROD-00099,Pharmacy,0.001871,0.16,1.1,True
+PROD-00100,Pharmacy,0.003761,0.44,1.8,True
+PROD-00101,Pharmacy,0.003857,0.75,1.2,True
+PROD-00102,Pharmacy,0.001372,0.28,2.1,True
+PROD-00103,Pharmacy,0.004685,0.5,2.5,True
+PROD-00104,Pharmacy,0.003556,0.98,3.0,True
+PROD-00105,Pharmacy,0.012384,0.42,1.2,True
+PROD-00106,Pharmacy,0.00251,0.17,1.2,True
+PROD-00107,Pharmacy,0.002066,0.39,0.8,True
+PROD-00108,Pharmacy,0.00936,0.86,2.3,True
+PROD-00109,Pharmacy,0.004245,0.33,1.5,True
+PROD-00110,Pharmacy,0.039762,0.79,1.6,True
+PROD-00111,Pharmacy,0.016746,0.34,0.8,True
+PROD-00112,Pharmacy,0.002608,0.1,1.8,True
+PROD-00113,Pharmacy,0.010203,0.75,1.3,True
+PROD-00114,Pharmacy,0.002212,1.41,1.0,True
+PROD-00115,Pharmacy,0.007628,0.48,1.3,True
+PROD-00116,Pharmacy,0.004967,0.25,0.6,True
+PROD-00117,Pharmacy,0.003403,0.18,1.6,True
+PROD-00118,Pharmacy,0.007166,0.46,0.9,True
+PROD-00119,Pharmacy,0.006051,0.51,3.1,True
+PROD-00120,Pharmacy,0.002279,0.49,1.0,True
+PROD-00121,Pharmacy,0.006543,0.35,0.8,True
+PROD-00122,Pharmacy,0.002413,1.68,1.9,True
+PROD-00123,Pharmacy,0.006201,0.84,0.7,True
+PROD-00124,Pharmacy,0.005887,1.14,2.2,True
+PROD-00125,Pharmacy,0.006667,1.16,1.8,True
+PROD-00126,Pharmacy,0.001965,0.64,1.6,True
+PROD-00127,Pharmacy,0.005014,0.37,1.2,True
+PROD-00128,Pharmacy,0.01074,0.92,2.1,True
+PROD-00129,Pharmacy,0.003548,0.17,1.2,True
+PROD-00130,Pharmacy,0.010356,0.34,2.0,True
+PROD-00131,Pharmacy,0.005522,0.94,1.6,True
+PROD-00132,Pharmacy,0.021974,0.35,1.1,True
+PROD-00133,Pharmacy,0.002178,0.59,1.2,True
+PROD-00134,Pharmacy,0.003449,0.6,1.1,True
+PROD-00135,Pharmacy,0.007907,0.58,2.2,True
+PROD-00136,Pharmacy,0.000999,0.45,1.0,True
+PROD-00137,Pharmacy,0.003966,1.05,0.9,True
+PROD-00138,Pharmacy,0.008064,0.21,1.3,True
+PROD-00139,Pharmacy,0.001677,1.07,1.6,True
+PROD-00140,Pharmacy,0.007092,0.18,2.1,True
+PROD-00141,Pharmacy,0.002966,0.29,0.8,True
+PROD-00142,Pharmacy,0.019648,0.63,0.6,True
+PROD-00143,Pharmacy,0.03099,0.36,0.8,True
+PROD-00144,Pharmacy,0.007515,0.6,1.6,True
+PROD-00145,Pharmacy,0.018626,0.34,0.7,True
+PROD-00146,Pharmacy,0.002175,0.3,0.6,True
+PROD-00147,Pharmacy,0.021116,0.58,1.9,True
+PROD-00148,Pharmacy,0.024047,0.66,2.1,True
+PROD-00149,Pharmacy,0.001613,0.11,1.1,True
+PROD-00150,Pharmacy,0.002635,0.89,1.3,True
+PROD-00151,Pharmacy,0.003278,0.33,1.0,True
+PROD-00152,Pharmacy,0.001353,0.72,1.3,True
+PROD-00153,Pharmacy,0.004356,0.16,1.5,True
+PROD-00154,Pharmacy,0.004228,0.15,2.2,True
+PROD-00155,Pharmacy,0.001999,0.15,1.6,True
+PROD-00156,Pharmacy,0.003274,0.48,2.2,True
+PROD-00157,Pharmacy,0.004739,0.13,1.0,True
+PROD-00158,Pharmacy,0.024987,0.39,1.5,True
+PROD-00159,Pharmacy,0.008573,0.69,2.2,True
+PROD-00160,Pharmacy,0.003031,0.27,1.2,True
+PROD-00161,Pharmacy,0.004084,0.8,2.1,True
+PROD-00162,Pharmacy,0.013075,0.38,1.7,True
+PROD-00163,Pharmacy,0.005662,0.37,0.8,True
+PROD-00164,Pharmacy,0.007514,0.67,2.0,True
+PROD-00165,Pharmacy,0.00091,0.33,1.8,True
+PROD-00166,Pharmacy,0.003071,1.2,2.8,True
+PROD-00167,Pharmacy,0.001822,0.55,1.6,True
+PROD-00168,Pharmacy,0.002145,0.87,0.9,True
+PROD-00169,Pharmacy,0.001495,0.32,1.2,True
+PROD-00170,Pharmacy,0.002576,0.37,2.0,True
+PROD-00171,Pharmacy,0.000407,0.39,0.8,True
+PROD-00172,Pharmacy,0.009141,0.22,0.7,True
+PROD-00173,Pharmacy,0.008459,1.07,2.0,True
+PROD-00174,Pharmacy,0.003452,0.34,2.1,True
+PROD-00175,Pharmacy,0.000515,1.56,1.0,True
+PROD-00176,Pharmacy,0.006531,0.42,0.9,True
+PROD-00177,Pharmacy,0.005428,1.51,0.6,True
+PROD-00178,Pharmacy,0.017534,0.24,0.8,True
+PROD-00179,Pharmacy,0.01052,0.58,1.2,True
+PROD-00180,Pharmacy,0.002585,0.28,3.0,True
+SKU-00181,Pharmacy,0.007482,0.39,4.1,True
+SKU-00182,Pharmacy,0.002009,0.25,0.6,True
+SKU-00183,Pharmacy,0.014701,0.66,2.1,True
+SKU-00184,Pharmacy,0.001913,0.14,1.2,True
+SKU-00185,Pharmacy,0.018477,0.12,1.4,True
+SKU-00186,Pharmacy,0.003387,0.09,2.1,True
+SKU-00187,Pharmacy,0.00244,0.73,2.6,True
+SKU-00188,Pharmacy,0.002813,0.68,0.7,True
+SKU-00189,Pharmacy,0.005047,0.87,1.8,True
+SKU-00190,Pharmacy,0.003051,2.69,3.1,True
+SKU-00191,Pharmacy,0.001781,0.58,0.6,True
+SKU-00192,Pharmacy,0.002453,0.33,0.5,True
+ITM-00193,Pharmacy,0.001179,1.02,2.3,True
+SKU-00194,Pharmacy,0.003239,0.23,2.0,True
+SKU-00195,Pharmacy,0.004009,0.08,1.7,True
+SKU-00196,Pharmacy,0.002152,0.32,0.6,True
+SKU-00197,Pharmacy,0.005231,0.52,2.4,True
+SKU-00198,Pharmacy,0.004633,"0,33",1.3,True
+SKU-00199,Pharmacy,0.005839,0.19,1.3,True
+SKU-00200,Pharmacy,0.008889,0.49,1.0,True
+SKU-00201,Cosmetics,0.005844,0.59,1.0,True
+SKU-00202,Cosmetics,0.005358,2.22,1.8,True
+SKU-00203,Cosmetics,0.002919,0.27,1.5,True
+SKU-00204,Cosmetics,0.002433,0.23,1.5,True
+SKU-00205,Cosmetics,0.008514,2.48,1.4,True
+ITM-00206,Cosmetics,0.000934,0.88,1.7,True
+SKU-00207,Cosmetics,0.007749,0.11,4.0,True
+SKU-00208,Cosmetics,0.01021,0.23,0.6,True
+SKU-00209,Cosmetics,0.004773,0.79,0.8,True
+SKU-00210,Cosmetics,0.008177,0.28,1.1,True
+SKU-00211,Cosmetics,0.001288,0.96,1.5,True
+SKU-00212,Cosmetics,0.011207,0.41,1.1,True
+SKU-00213,Cosmetics,0.004265,0.23,1.8,True
+SKU-00214,Cosmetics,0.00636,0.21,2.0,True
+SKU-00215,Cosmetics,0.007519,0.27,1.2,True
+SKU-00216,Cosmetics,0.006491,0.2,1.2,True
+SKU-00217,Cosmetics,0.016145,1.13,0.5,True
+SKU-00218,Cosmetics,0.004709,0.26,2.1,True
+SKU-00219,Cosmetics,0.003443,0.8,0.9,True
+SKU-00220,Cosmetics,0.004914,1.24,1.4,True
+SKU-00221,Cosmetics,0.001469,0.24,0.9,True
+SKU-00222,Cosmetics,0.002477,0.19,2.4,True
+SKU-00223,Cosmetics,0.002754,0.12,0.7,True
+SKU-00224,Cosmetics,0.001891,0.14,1.3,True
+ITM-00225,Cosmetics,0.004311,0.21,1.3,True
+SKU-00226,Cosmetics,0.010924,0.41,3.9,True
+SKU-00227,Cosmetics,0.003755,1.15,1.4,True
+SKU-00228,Cosmetics,0.012615,1.49,1.2,True
+SKU-00229,Cosmetics,0.007552,0.63,1.1,True
+SKU-00230,Cosmetics,0.010797,0.15,2.9,True
+SKU-00231,Cosmetics,0.001943,0.39,1.6,True
+SKU-00232,Cosmetics,0.003276,0.4,2.3,True
+SKU-00233,Cosmetics,0.008965,0.19,0.7,True
+SKU-00234,Cosmetics,0.004226,0.35,1.0,True
+SKU-00235,Cosmetics,0.012271,0.24,1.2,True
+SKU-00236,Cosmetics,0.004127,0.32,1.1,True
+SKU-00237,Cosmetics,0.002396,0.62,2.2,True
+SKU-00238,Cosmetics,0.003827,0.17,3.3,True
+SKU-00239,Cosmetics,0.000817,0.39,1.2,True
+SKU-00240,Cosmetics,0.009323,0.56,1.6,True
+SKU-00241,Cosmetics,0.018204,0.75,1.1,True
+SKU-00242,Cosmetics,0.001688,0.2,1.1,True
+SKU-00243,Cosmetics,0.002019,0.93,1.0,True
+SKU-00244,Cosmetics,0.010476,0.47,1.7,True
+SKU-00245,Cosmetics,0.001762,0.08,1.9,True
+SKU-00246,Cosmetics,0.001586,0.12,0.7,True
+SKU-00247,Cosmetics,0.009096,0.27,1.6,True
+SKU-00248,Cosmetics,0.001644,0.62,0.9,True
+SKU-00249,Cosmetics,0.002172,1.14,2.0,True
+SKU-00250,Cosmetics,0.001399,0.8,1.3,True
+ITM-00251,Cosmetics,0.006609,0.12,2.3,True
+SKU-00252,Cosmetics,0.007043,0.28,1.6,True
+SKU-00253,Cosmetics,0.003192,0.1,1.3,True
+ITM-00254,Cosmetics,0.009009,0.08,2.5,True
+SKU-00255,Cosmetics,0.002734,0.11,0.8,True
+ITM-00256,Cosmetics,0.001147,0.41,1.3,True
+SKU-00257,Cosmetics,0.006842,0.24,1.5,True
+ITM-00258,Cosmetics,0.009271,0.18,0.4,True
+ITM-00259,Cosmetics,0.006989,2.12,1.3,True
+SKU-00260,Cosmetics,0.004803,0.3,3.0,True
+SKU-00261,Cosmetics,0.008469,0.26,1.0,True
+SKU-00262,Cosmetics,0.001873,1.6,1.2,True
+SKU-00263,Cosmetics,0.002011,0.6,1.7,True
+SKU-00264,Cosmetics,0.002708,"0,17",0.7,True
+SKU-00265,Cosmetics,0.005072,0.28,0.9,True
+SKU-00266,Cosmetics,0.004637,0.15,1.3,True
+ITM-00267,Cosmetics,0.011588,2.27,1.9,True
+SKU-00268,Cosmetics,0.010494,2.18,0.8,True
+SKU-00269,Cosmetics,0.00802,0.44,2.3,True
+SKU-00270,Cosmetics,0.00144,0.21,0.8,True
+SKU-00271,Cosmetics,0.000819,0.39,1.2,True
+SKU-00272,Cosmetics,0.004537,0.37,2.4,True
+SKU-00273,Cosmetics,0.001907,0.46,2.3,True
+SKU-00274,Cosmetics,0.002639,0.22,1.2,True
+SKU-00275,Cosmetics,0.000674,0.19,1.1,True
+SKU-00276,Cosmetics,0.00216,0.05,0.5,True
+SKU-00277,Cosmetics,0.002883,0.24,2.0,True
+SKU-00278,Cosmetics,0.007727,0.41,1.4,True
+SKU-00279,Cosmetics,0.001043,0.31,1.2,True
+SKU-00280,Cosmetics,0.006056,0.05,1.1,True
+SKU-00281,Cosmetics,0.005596,0.52,1.7,True
+SKU-00282,Cosmetics,0.004238,1.08,0.4,True
+SKU-00283,Cosmetics,0.004594,0.81,0.9,True
+SKU-00284,Cosmetics,0.004462,0.21,2.2,True
+SKU-00285,Cosmetics,0.005789,0.21,1.4,True
+SKU-00286,Cosmetics,0.003198,0.69,1.8,True
+SKU-00287,Cosmetics,0.001481,0.4,0.7,True
+SKU-00288,Cosmetics,0.015006,0.23,2.3,True
+SKU-00289,Cosmetics,0.010397,0.21,0.5,True
+SKU-00290,Cosmetics,0.000891,0.21,3.5,True
+SKU-00291,Cosmetics,0.002943,0.41,2.6,True
+SKU-00292,Cosmetics,0.004464,0.39,1.8,True
+SKU-00293,Cosmetics,0.002295,0.39,1.6,True
+SKU-00294,Cosmetics,0.007477,0.44,1.3,True
+SKU-00295,Cosmetics,0.002011,0.13,2.1,True
+SKU-00296,Cosmetics,0.001852,0.06,1.0,True
+SKU-00297,Cosmetics,0.002232,"0,68",1.4,True
+SKU-00298,Cosmetics,0.005388,0.29,0.9,True
+SKU-00299,Cosmetics,0.001239,1.17,2.0,True
+SKU-00300,Cosmetics,0.010866,0.29,1.2,True
+SKU-00301,Cosmetics,0.004184,0.16,0.8,True
+SKU-00302,Cosmetics,0.00346,0.45,0.9,True
+SKU-00303,Cosmetics,0.020397,"0,64",0.8,True
+SKU-00304,Cosmetics,0.006247,0.73,2.3,True
+SKU-00305,Cosmetics,0.001642,1.13,1.4,True
+SKU-00306,Cosmetics,0.003702,0.19,1.4,True
+SKU-00307,Cosmetics,0.002419,0.11,1.1,True
+SKU-00308,Cosmetics,0.001769,0.65,0.8,True
+SKU-00309,Cosmetics,0.006364,0.5,1.8,True
+SKU-00310,Cosmetics,0.003187,0.36,1.3,True
+SKU-00311,Cosmetics,0.005411,0.15,1.2,True
+SKU-00312,Cosmetics,0.004878,0.71,0.6,True
+SKU-00313,Cosmetics,0.034239,0.41,1.0,True
+SKU-00314,Cosmetics,0.003457,0.33,0.9,True
+SKU-00315,Cosmetics,0.009742,0.17,1.2,True
+SKU-00316,Cosmetics,0.003586,0.18,3.8,True
+SKU-00317,Cosmetics,0.004713,0.16,0.8,True
+SKU-00318,Cosmetics,0.007141,0.3,0.7,True
+ITM-00319,Cosmetics,0.010155,"0,38",1.4,True
+SKU-00320,Cosmetics,0.004645,1.12,1.2,True
+SKU-00321,Cosmetics,0.00595,0.57,1.4,True
+SKU-00322,Cosmetics,0.003792,1.45,1.1,True
+SKU-00323,Cosmetics,0.003844,0.42,1.1,True
+SKU-00324,Cosmetics,0.004464,0.4,2.1,True
+SKU-00325,Cosmetics,0.006177,0.68,3.2,True
+SKU-00326,Cosmetics,0.007178,0.32,1.4,True
+SKU-00327,Cosmetics,0.002985,0.43,1.5,True
+SKU-00328,Cosmetics,0.004841,0.2,1.8,True
+SKU-00329,Cosmetics,0.004384,2.13,1.5,True
+SKU-00330,Cosmetics,0.000523,0.23,1.9,True
+SKU-00331,Cosmetics,0.00464,0.74,1.8,True
+SKU-00332,Cosmetics,0.004062,0.35,3.0,True
+SKU-00333,Cosmetics,0.007745,0.6,1.6,True
+SKU-00334,Cosmetics,0.004469,0.19,2.2,True
+SKU-00335,Cosmetics,0.002256,0.13,1.0,True
+SKU-00336,Cosmetics,0.000352,0.48,1.6,True
+SKU-00337,Cosmetics,0.002886,1.01,0.6,True
+SKU-00338,Cosmetics,0.003354,0.41,1.8,True
+SKU-00339,Cosmetics,0.0104,0.37,1.7,True
+ITM-00340,Cosmetics,0.019616,0.49,0.6,True
+SKU-00341,Cosmetics,0.001284,0.89,2.2,True
+SKU-00342,Cosmetics,0.002793,0.71,0.9,True
+SKU-00343,Cosmetics,0.013287,0.68,4.3,True
+SKU-00344,Cosmetics,0.003454,0.22,2.7,True
+SKU-00345,Cosmetics,0.003777,1.37,1.6,True
+SKU-00346,Cosmetics,0.010405,0.58,1.3,True
+SKU-00347,Cosmetics,0.002794,0.84,0.9,True
+SKU-00348,Cosmetics,0.002642,0.23,2.3,True
+SKU-00349,Cosmetics,0.005791,0.54,0.6,True
+SKU-00350,Cosmetics,0.007715,0.25,1.3,True
+SKU-00351,Food & Beverage,0.006464,0.18,2.6,True
+SKU-00352,Food & Beverage,0.001675,0.18,1.1,True
+SKU-00353,Food & Beverage,0.002679,0.39,1.5,True
+SKU-00354,Food & Beverage,0.001754,0.33,1.1,True
+SKU-00355,Food & Beverage,0.002053,0.46,1.5,True
+SKU-00356,Food & Beverage,0.008725,0.53,1.7,True
+SKU-00357,Food & Beverage,0.002234,0.52,1.1,True
+SKU-00358,Food & Beverage,0.00794,0.81,0.7,True
+SKU-00359,Food & Beverage,0.003223,0.84,1.4,True
+SKU-00360,Food & Beverage,0.005325,0.38,2.0,True
+SKU-00361,Food & Beverage,0.013189,1.6,0.9,True
+SKU-00362,Food & Beverage,0.002671,1.02,2.0,True
+SKU-00363,Food & Beverage,0.001818,0.43,1.2,True
+SKU-00364,Food & Beverage,0.006018,0.25,1.6,True
+ITM-00365,Food & Beverage,0.008956,0.58,1.1,True
+SKU-00366,Food & Beverage,0.004038,0.3,1.0,True
+SKU-00367,Food & Beverage,0.002481,0.4,1.6,True
+SKU-00368,Food & Beverage,0.001902,0.34,1.0,True
+SKU-00369,Food & Beverage,0.007424,0.4,1.1,True
+SKU-00370,Food & Beverage,0.017655,0.26,1.7,True
+SKU-00371,Food & Beverage,0.007983,0.29,1.8,True
+SKU-00372,Food & Beverage,0.014859,0.52,0.8,True
+SKU-00373,Food & Beverage,0.002537,"0,35",1.2,True
+SKU-00374,Food & Beverage,0.00175,2.45,2.0,True
+SKU-00375,Food & Beverage,0.010693,"1,57",1.9,True
+SKU-00376,Food & Beverage,0.004503,1.03,1.4,True
+SKU-00377,Food & Beverage,0.003,0.09,1.9,True
+SKU-00378,Food & Beverage,0.011964,0.28,3.0,True
+SKU-00379,Food & Beverage,0.00842,0.14,2.3,True
+SKU-00380,Food & Beverage,0.003201,1.52,1.4,True
+SKU-00381,Food & Beverage,0.004489,0.53,0.8,True
+SKU-00382,Food & Beverage,0.00644,0.66,1.0,True
+SKU-00383,Food & Beverage,0.001836,0.13,2.5,True
+SKU-00384,Food & Beverage,0.004162,0.26,0.6,True
+SKU-00385,Food & Beverage,0.000735,0.24,1.0,True
+SKU-00386,Food & Beverage,0.00481,0.51,1.4,True
+SKU-00387,Food & Beverage,0.010137,0.42,0.5,True
+ITM-00388,Food & Beverage,0.001574,0.18,1.2,True
+SKU-00389,Food & Beverage,0.021552,0.47,1.3,True
+SKU-00390,Food & Beverage,0.011008,0.13,1.1,True
+SKU-00391,Food & Beverage,0.008368,0.51,1.6,True
+SKU-00392,Food & Beverage,0.002087,0.59,1.1,True
+SKU-00393,Food & Beverage,0.000884,1.03,0.6,True
+SKU-00394,Food & Beverage,0.002334,0.38,1.2,True
+SKU-00395,Food & Beverage,0.003259,0.15,2.7,True
+SKU-00396,Food & Beverage,0.00607,0.21,2.4,True
+SKU-00397,Food & Beverage,0.003959,0.3,2.9,True
+SKU-00398,Food & Beverage,0.002695,0.38,0.9,True
+SKU-00399,Food & Beverage,0.002286,1.01,2.5,True
+SKU-00400,Food & Beverage,0.005081,0.29,1.2,True
+SKU-00401,Food & Beverage,0.001247,0.11,1.9,True
+SKU-00402,Food & Beverage,0.007515,0.24,1.3,True
+SKU-00403,Food & Beverage,0.006499,0.77,2.2,True
+SKU-00404,Food & Beverage,0.014602,0.3,2.9,True
+ITM-00405,Food & Beverage,0.003613,0.19,0.8,True
+SKU-00406,Food & Beverage,0.001652,0.21,1.5,True
+SKU-00407,Food & Beverage,0.005051,0.26,1.3,True
+SKU-00408,Food & Beverage,0.002679,0.3,0.9,True
+SKU-00409,Food & Beverage,0.004371,0.24,1.8,True
+SKU-00410,Food & Beverage,0.009945,0.18,1.1,True
+SKU-00411,Food & Beverage,0.006453,0.52,1.7,True
+SKU-00412,Food & Beverage,0.013138,0.58,1.5,True
+SKU-00413,Food & Beverage,0.001744,"0,11",1.7,True
+SKU-00414,Food & Beverage,0.010877,0.29,3.0,True
+SKU-00415,Food & Beverage,0.008519,0.26,1.7,True
+SKU-00416,Food & Beverage,0.002154,0.42,2.0,True
+SKU-00417,Food & Beverage,0.001357,0.61,0.9,True
+SKU-00418,Food & Beverage,0.009647,0.32,0.9,True
+SKU-00419,Food & Beverage,0.005082,0.24,1.1,True
+SKU-00420,Food & Beverage,0.009935,0.07,1.8,True
+SKU-00421,Food & Beverage,0.008654,0.19,2.2,True
+ITM-00422,Food & Beverage,0.001012,1.16,1.2,True
+SKU-00423,Food & Beverage,0.006684,0.53,2.5,True
+SKU-00424,Food & Beverage,0.002707,0.22,2.1,True
+SKU-00425,Food & Beverage,0.003887,0.23,1.5,True
+SKU-00426,Food & Beverage,0.002857,0.24,2.0,True
+SKU-00427,Food & Beverage,0.001874,0.33,2.5,True
+SKU-00428,Food & Beverage,0.006958,0.17,1.1,True
+SKU-00429,Food & Beverage,0.00083,0.15,1.0,True
+SKU-00430,Food & Beverage,0.006417,0.26,1.1,True
+SKU-00431,Food & Beverage,0.001539,0.19,2.0,True
+SKU-00432,Food & Beverage,0.004281,0.33,1.7,True
+SKU-00433,Food & Beverage,0.003693,0.72,1.1,True
+SKU-00434,Food & Beverage,0.006363,0.23,0.7,True
+SKU-00435,Food & Beverage,0.002968,0.21,1.1,True
+SKU-00436,Food & Beverage,0.005256,0.62,1.0,True
+SKU-00437,Food & Beverage,0.003835,0.53,0.9,True
+SKU-00438,Food & Beverage,0.005518,0.09,1.2,True
+SKU-00439,Food & Beverage,0.005391,0.85,1.3,True
+ITM-00440,Food & Beverage,0.003731,0.3,1.0,True
+SKU-00441,Food & Beverage,0.035005,0.65,1.1,True
+SKU-00442,Food & Beverage,0.005284,0.71,0.6,True
+ITM-00443,Food & Beverage,0.003414,0.74,3.3,True
+SKU-00444,Food & Beverage,0.005799,0.29,1.0,True
+SKU-00445,Food & Beverage,0.007539,0.16,1.6,True
+SKU-00446,Food & Beverage,0.002522,0.79,1.3,True
+SKU-00447,Food & Beverage,0.002271,2.36,2.9,True
+SKU-00448,Food & Beverage,0.010783,0.24,0.9,True
+SKU-00449,Food & Beverage,0.002963,"0,61",0.7,True
+SKU-00450,Food & Beverage,0.004481,"0,15",0.7,True
+SKU-00451,Food & Beverage,0.002322,0.47,1.7,True
+ITM-00452,Food & Beverage,0.01349,0.58,3.3,True
+SKU-00453,Food & Beverage,0.012618,0.26,2.3,True
+SKU-00454,Food & Beverage,0.003797,0.21,2.7,True
+SKU-00455,Food & Beverage,0.002742,0.23,1.6,True
+SKU-00456,Food & Beverage,0.004302,"0,27",2.9,True
+SKU-00457,Food & Beverage,0.000818,0.46,1.6,True
+SKU-00458,Food & Beverage,0.003428,0.88,2.1,True
+SKU-00459,Food & Beverage,0.012491,0.16,1.8,True
+SKU-00460,Food & Beverage,0.006491,0.2,1.9,True
+SKU-00461,Food & Beverage,0.003014,0.21,2.2,True
+SKU-00462,Food & Beverage,0.003909,0.36,1.3,True
+SKU-00463,Food & Beverage,0.012042,0.35,0.8,True
+ITM-00464,Food & Beverage,0.004035,0.46,2.0,True
+SKU-00465,Food & Beverage,0.005242,0.18,1.8,True
+SKU-00466,Food & Beverage,0.006415,0.6,1.6,True
+SKU-00467,Food & Beverage,0.003653,0.39,0.8,True
+SKU-00468,Food & Beverage,0.006941,0.36,1.1,True
+SKU-00469,Food & Beverage,0.004908,0.18,2.0,True
+SKU-00470,Food & Beverage,0.0069,0.38,1.4,True
+SKU-00471,Food & Beverage,0.00233,0.32,1.8,True
+SKU-00472,Food & Beverage,0.000804,0.19,1.9,True
+SKU-00473,Food & Beverage,0.008351,0.4,0.8,True
+SKU-00474,Food & Beverage,0.003492,0.09,2.6,True
+SKU-00475,Food & Beverage,0.009532,0.12,1.8,True
+SKU-00476,Food & Beverage,0.003859,0.36,2.5,True
+SKU-00477,Food & Beverage,0.007601,0.3,2.8,True
+SKU-00478,Food & Beverage,0.00841,0.44,1.4,True
+SKU-00479,Food & Beverage,0.003958,0.22,0.5,True
+SKU-00480,Food & Beverage,0.026935,0.18,0.8,True
+SKU-00481,Baby Care,0.001468,0.16,1.5,True
+SKU-00482,Baby Care,0.011031,0.86,2.3,True
+SKU-00483,Baby Care,0.00092,0.75,0.7,True
+SKU-00484,Baby Care,0.001768,0.42,1.5,True
+ITM-00485,Baby Care,0.003362,0.81,0.5,True
+SKU-00486,Baby Care,0.005268,0.29,1.9,True
+SKU-00487,Baby Care,0.002723,0.07,2.7,True
+SKU-00488,Baby Care,0.002969,"0,7",0.8,True
+SKU-00489,Baby Care,0.00047,0.34,2.1,True
+SKU-00490,Baby Care,0.010744,0.4,1.2,True
+SKU-00491,Baby Care,0.00641,0.13,0.8,True
+SKU-00492,Baby Care,0.00217,0.54,1.2,True
+SKU-00493,Baby Care,0.002153,0.57,2.1,True
+SKU-00494,Baby Care,0.009969,0.42,3.0,True
+SKU-00495,Baby Care,0.003208,0.24,1.5,True
+SKU-00496,Baby Care,0.006004,0.44,3.7,True
+SKU-00497,Baby Care,0.003406,0.07,1.3,True
+SKU-00498,Baby Care,0.004001,"0,48",1.0,True
+SKU-00499,Baby Care,0.002956,0.6,1.5,True
+SKU-00500,Baby Care,0.009626,0.6,1.5,True
+SKU-00501,Baby Care,0.003136,0.44,2.4,True
+SKU-00502,Baby Care,0.003618,0.26,0.4,True
+SKU-00503,Baby Care,0.003957,0.15,1.3,True
+SKU-00504,Baby Care,0.00186,0.45,3.5,True
+SKU-00505,Baby Care,0.001288,0.11,1.0,True
+SKU-00506,Baby Care,0.002089,0.76,1.8,True
+SKU-00507,Baby Care,0.001045,0.73,1.0,True
+SKU-00508,Baby Care,0.003518,0.09,2.1,True
+SKU-00509,Baby Care,0.002015,1.3,1.0,True
+SKU-00510,Baby Care,0.008685,0.36,0.9,True
+SKU-00511,Baby Care,0.00385,0.56,0.9,True
+SKU-00512,Baby Care,0.001572,0.15,2.2,True
+SKU-00513,Baby Care,0.002398,"0,29",1.6,True
+SKU-00514,Baby Care,0.002768,0.42,2.7,True
+ITM-00515,Baby Care,0.006825,1.05,0.7,True
+SKU-00516,Baby Care,0.001048,0.37,1.3,True
+SKU-00517,Baby Care,0.003977,0.77,0.7,True
+SKU-00518,Baby Care,0.003951,0.13,0.8,True
+SKU-00519,Baby Care,0.003436,0.66,4.1,True
+SKU-00520,Baby Care,0.004709,0.43,1.4,True
+SKU-00521,Baby Care,0.00258,0.8,0.6,True
+SKU-00522,Baby Care,0.00348,0.4,2.2,True
+SKU-00523,Baby Care,0.006824,0.39,0.7,True
+SKU-00524,Baby Care,0.001223,0.9,0.4,True
+SKU-00525,Baby Care,0.005901,0.32,2.5,True
+SKU-00526,Baby Care,0.007068,0.37,1.8,True
+SKU-00527,Baby Care,0.008783,0.36,1.7,True
+SKU-00528,Baby Care,0.00404,0.34,1.4,True
+SKU-00529,Baby Care,0.043661,0.65,4.9,True
+SKU-00530,Baby Care,0.00406,0.3,0.8,True
+SKU-00531,Baby Care,0.014737,0.2,2.1,True
+ITM-00532,Baby Care,0.001144,0.27,1.4,True
+SKU-00533,Baby Care,0.002534,0.33,0.5,True
+SKU-00534,Baby Care,0.002605,0.89,1.8,True
+SKU-00535,Baby Care,0.001718,0.58,2.0,True
+ITM-00536,Baby Care,0.006212,0.59,1.7,True
+SKU-00537,Baby Care,0.005819,0.31,2.3,True
+SKU-00538,Baby Care,0.008663,1.06,2.4,True
+SKU-00539,Baby Care,0.001637,0.31,0.3,True
+SKU-00540,Baby Care,0.001788,0.32,0.8,True
+ITM-00541,Baby Care,0.001918,0.21,2.7,True
+SKU-00542,Baby Care,0.006681,0.63,1.3,True
+SKU-00543,Baby Care,0.006597,0.23,1.0,True
+SKU-00544,Baby Care,0.001458,0.25,2.9,True
+SKU-00545,Baby Care,0.002497,0.63,1.5,True
+SKU-00546,Baby Care,0.001064,0.25,1.3,True
+SKU-00547,Baby Care,0.002212,0.29,2.3,True
+SKU-00548,Baby Care,0.002689,0.19,1.1,True
+SKU-00549,Baby Care,0.003826,0.35,4.3,True
+SKU-00550,Baby Care,0.004676,0.14,0.8,True
+SKU-00551,Baby Care,0.00153,0.35,0.9,True
+SKU-00552,Baby Care,0.002926,1.12,1.6,True
+SKU-00553,Baby Care,0.001547,0.39,0.6,True
+SKU-00554,Baby Care,0.008191,0.41,1.2,True
+SKU-00555,Baby Care,0.006808,0.15,0.9,True
+SKU-00556,Baby Care,0.00571,0.1,0.7,True
+ITM-00557,Baby Care,0.002406,0.4,1.9,True
+SKU-00558,Baby Care,0.01005,0.17,0.8,True
+ITM-00559,Baby Care,0.001395,0.18,1.4,True
+SKU-00560,Baby Care,0.001378,0.38,0.9,True
+SKU-00561,Baby Care,0.003734,0.64,0.9,True
+SKU-00562,Baby Care,0.004933,0.12,1.2,True
+SKU-00563,Baby Care,0.00637,0.65,3.4,True
+SKU-00564,Baby Care,0.002812,0.97,2.1,True
+SKU-00565,Baby Care,0.004493,0.65,0.5,True
+SKU-00566,Baby Care,0.006997,0.1,0.7,True
+SKU-00567,Baby Care,0.005269,0.3,1.0,True
+SKU-00568,Baby Care,0.004101,0.38,1.9,True
+SKU-00569,Baby Care,0.006133,0.08,0.7,True
+SKU-00570,Baby Care,0.003176,1.05,1.9,True
+SKU-00571,Household,0.005844,0.74,1.1,True
+SKU-00572,Household,0.009012,0.32,0.8,True
+SKU-00573,Household,0.002852,0.28,0.8,True
+SKU-00574,Household,0.012885,0.29,0.9,True
+SKU-00575,Household,0.006464,0.26,0.9,True
+SKU-00576,Household,0.001192,0.53,1.0,True
+SKU-00577,Household,0.004273,0.27,1.0,True
+SKU-00578,Household,0.006442,0.98,2.5,True
+SKU-00579,Household,0.004591,0.98,3.5,True
+SKU-00580,Household,0.006259,0.13,2.9,True
+SKU-00581,Household,0.009252,0.95,2.1,True
+SKU-00582,Household,0.002155,0.31,2.9,True
+SKU-00583,Household,0.008044,0.53,3.9,True
+SKU-00584,Household,0.002498,0.56,3.4,True
+SKU-00585,Household,0.009124,0.09,2.0,True
+SKU-00586,Household,0.001711,0.42,2.4,True
+SKU-00587,Household,0.020872,0.25,1.8,True
+SKU-00588,Household,0.011893,0.12,2.0,True
+SKU-00589,Household,0.00438,0.18,2.7,True
+SKU-00590,Household,0.004201,0.2,1.2,True
+SKU-00591,Household,0.005487,0.12,2.6,True
+SKU-00592,Household,0.000912,0.71,2.7,True
+SKU-00593,Household,0.00094,0.11,6.3,True
+SKU-00594,Household,0.000964,0.41,1.3,True
+SKU-00595,Household,0.006198,0.33,1.8,True
+SKU-00596,Household,0.004479,0.56,2.0,True
+SKU-00597,Household,0.002626,0.64,1.1,True
+SKU-00598,Household,0.00695,0.19,1.4,True
+SKU-00599,Household,0.004765,1.3,2.3,True
+SKU-00600,Household,0.008103,0.58,2.0,True
+SKU-00601,Household,0.009164,0.47,1.1,True
+SKU-00602,Household,0.003773,0.43,0.9,True
+SKU-00603,Household,0.008158,0.34,1.4,True
+SKU-00604,Household,0.014152,0.25,0.8,True
+SKU-00605,Household,0.003241,0.05,1.0,True
+SKU-00606,Household,0.007248,0.4,1.1,True
+SKU-00607,Household,0.007288,1.55,2.2,True
+SKU-00608,Household,0.003516,0.57,3.0,True
+SKU-00609,Household,0.004912,0.12,1.8,True
+SKU-00610,Household,0.001216,0.34,2.8,True
+ITM-00611,Household,0.004271,0.61,1.7,True
+SKU-00612,Household,0.001718,0.45,0.4,True
+SKU-00613,Household,0.002526,0.54,0.7,True
+SKU-00614,Household,0.009338,0.17,1.8,True
+SKU-00615,Household,0.001902,0.41,1.3,True
+SKU-00616,Household,0.001213,0.45,0.6,True
+SKU-00617,Household,0.00289,0.12,2.7,True
+ITM-00618,Household,0.015274,1.78,2.4,True
+SKU-00619,Household,0.002978,0.28,1.3,True
+SKU-00620,Household,0.011281,0.85,1.5,True
+SKU-00621,Household,0.004597,0.9,2.2,True
+SKU-00622,Household,0.003407,0.06,1.6,True
+SKU-00623,Household,0.003505,0.58,2.5,True
+SKU-00624,Household,0.016004,0.26,0.5,True
+SKU-00625,Household,0.006272,1.72,1.2,True
+SKU-00626,Household,0.011486,4.43,1.5,True
+SKU-00627,Household,0.002199,0.61,1.6,True
+ITM-00628,Household,0.001776,0.21,1.1,True
+SKU-00629,Household,0.00425,0.87,0.7,True
+SKU-00630,Household,0.003417,0.44,0.6,True
+SKU-00631,Household,0.006865,0.48,0.9,True
+SKU-00632,Household,0.011305,0.66,0.9,True
+SKU-00633,Household,0.006313,0.23,1.3,True
+SKU-00634,Household,0.004928,0.59,0.8,True
+SKU-00635,Household,0.004209,0.4,1.4,True
+SKU-00636,Household,0.008939,0.5,1.7,True
+SKU-00637,Household,0.010865,1.13,4.6,True
+ITM-00638,Household,0.0017,1.43,1.0,True
+SKU-00639,Household,0.002043,0.39,0.9,True
+SKU-00640,Household,0.001522,0.36,3.0,True
+SKU-00641,Household,0.002078,0.15,1.5,True
+SKU-00642,Household,0.007917,1.05,1.3,True
+SKU-00643,Household,0.006874,0.14,0.9,True
+SKU-00644,Food & Beverage,0.003865,0.24,0.0,False
+SKU-00645,Pharmacy,0.001681,1.23,0.0,False
+SKU-00646,Pharmacy,0.002807,0.98,0.0,False
+SKU-00647,Baby Care,0.002109,1.47,0.0,False
+SKU-00648,Household,0.002864,0.35,0.0,False
+SKU-00649,Food & Beverage,0.009232,0.55,0.0,False
+SKU-00650,Household,0.005615,0.13,0.0,False
+SKU-00651,Food & Beverage,0.001066,0.67,0.0,False
+SKU-00652,Pharmacy,0.003108,0.77,0.0,False
+SKU-00653,Pharmacy,0.001775,0.29,0.0,False
+SKU-00654,Cosmetics,0.005255,0.43,0.0,False
